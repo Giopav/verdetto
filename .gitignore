@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dati (non versionati)
+data/*
+!data/.gitkeep
