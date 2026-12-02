@@ -1,5 +1,5 @@
-torch
+torch==2.11.0
 torchvision
-torchgeo
+torchgeo==0.10.1
 rasterio
 matplotlib
